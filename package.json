@@ -1,0 +1,16 @@
+{
+  "name": "ai-text-summarizer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CLI tool to summarize text using LLM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.0",
+    "express": "^5.2.1",
+    "openai": "^4.0.0"
+  }
+}
